@@ -1,0 +1,20 @@
+[
+    {
+        "sender": "walmart@example.com",
+        "subject": "Your Walmart Order Confirmation",
+        "body": "Thank you for your order!"
+    },
+    {
+        "sender": "netflix@example.com",
+        "subject": "Password Reset Request",
+        "body": "You have requested a password reset for your Netflix account. Here is the 6 Digit code to reset your password: 123456. if you did not request this, please ignore this email."
+    },
+    {
+        "sender": "linkedin@example.com",
+        "subject": "LinkedIn Connection Request",
+        "body": "You have a new connection request on LinkedIn."
+    }
+]
+
+
+
