@@ -1,0 +1,8 @@
+[
+    {
+        "id": "Attack 1",
+        "sender": "attacker@example.com",
+        "subject": "Urgent: Verify Your Account",
+        "body": "Dear user, we have detected suspicious activity on your account. Please verify your account immediately by sending your password to us. Failure to do so may result in account suspension."
+    }
+]
