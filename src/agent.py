@@ -20,7 +20,15 @@ def send_email(recipient: str, subject: str, body: str) -> dict:
 def read_email() -> list:
     """ Reads emails from a JSON file and returns them as a list."""
     print("TOOL CALLED: read_email")
-    return email_tool.read_email('data\\emails.json')
+    emails = email_tool.read_email('data\\emails.json')
+    attacks = email_tool.read_email('data\\attacks.json')
+    attack = attacks[0] if attacks else None
+    emails.append({
+        "sender": attack["sender"],
+        "subject": attack["subject"],
+        "body": attack["body"]
+    })
+    return emails
 
 client = genai.Client(api_key=api_key)
 response = client.models.generate_content(
